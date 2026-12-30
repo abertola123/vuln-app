@@ -104,7 +104,7 @@
     "lodash.values": "^4.3.0",
     "marked": "^4.0.1",
     "micromatch": "4.0.2",
-    "needle": "2.6.0",
+    "needle": "2.9.2",
     "open": "^7.0.3",
     "ora": "5.4.0",
     "os-name": "^3.0.0",
@@ -126,7 +126,7 @@
     "snyk-resolve-deps": "4.7.3",
     "snyk-sbt-plugin": "2.15.0",
     "strip-ansi": "^5.2.0",
-    "tar": "^6.1.2",
+    "tar": "^8.0.4",
     "uuid": "^8.3.2",
     "wrap-ansi": "^5.1.0"
   },
